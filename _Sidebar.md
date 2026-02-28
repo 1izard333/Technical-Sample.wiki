@@ -1,5 +1,3 @@
-# Welcome
-## ZCU-102
-## LOBO-SAT
-* [STAR-TRAK] (STAR-TRAK)
-## Mission Concept Design
+* [Home](https://github.com)
+* [Installation Guide](https://github.com)
+* [Usage Examples](https://github.com)
