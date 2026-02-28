@@ -5,6 +5,8 @@ I have organized this wiki into sections of various projects/works I wanted to s
 Thank you for your time looking through my work!
 
 # ZYNQ UltraSCALE+ ZCU-102 Internal ADC 
+Here is the [Block Design](https://github.com/1izard333/Technical-Sample/blob/main/ZCU-102/Block%20Design.png)
+
 # LOBO-SAT
 # STAR-TRAK
 # Mission Concept Design
