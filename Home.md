@@ -10,6 +10,6 @@ Thank you for your time looking through my work!
 
 ### [LOBO-SAT](https://github.com/1izard333/Technical-Sample/wiki/LOBO%E2%80%90SAT)
 
-### STAR-TRAK(https://github.com/1izard333/Technical-Sample/wiki/STAR%E2%80%90TRAK)
+### [STAR-TRAK](https://github.com/1izard333/Technical-Sample/wiki/STAR%E2%80%90TRAK)
 
 ### [Mission Concept Design](https://github.com/1izard333/Technical-Sample/wiki/Mission-Concept-Design)
