@@ -12,9 +12,9 @@ Here are snippets of my technical work on the Sparkfun IMU icm-20948 with a rasp
 
 --> Work Images
 
-    * [Sparkfun IMU icm-20948 and Fisheye Arducam with a Raspberry Pi zero 2 w](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/images/pi-imu-arducam.jpeg) 
+* [Sparkfun IMU icm-20948 and Fisheye Arducam with a Raspberry Pi zero 2 w](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/images/pi-imu-arducam.jpeg) 
 
-    * [Picam with Raspberry Pi zero 2 w](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/images/pi-picam.jpeg)
+* [Picam with Raspberry Pi zero 2 w](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/images/pi-picam.jpeg)
 
 
 Additionally, I wanted to share some other files I have been working with my team on for the project. These are incomplete, but may be of interest in the sense of providing some insight into my project management skills
