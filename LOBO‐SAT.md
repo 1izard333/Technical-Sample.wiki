@@ -6,9 +6,12 @@ LOBO-SAT is UNM Small Satellite Group's first mission - a videography and teleme
 
 My role on this mission is both the project manager and also payload systems lead. I am currently working with the comms team to get the Sparkfun IMU icm-20948 to capture data and transmit it via a LoRa comms module. Additionally, I am investigating the capabilities of the Fisheye Arducam in comparison the the standard picam for our mission needs. Simultaneously I have been harvesting funds for the group, managing orders, and compiling the BoM for the mission. I also lead meetings, assigning tasks for students based on what has been done and what needs to be done.
 
-Here are snippets of my technical work on the Sparkfun IMU icm-20948 with a raspberry pi zero 2 w.
+# Payload Technical Work
+Bellow are snippets of my technical work on the Sparkfun IMU icm-20948 with a raspberry pi zero 2 w. I have set up a virtual environment on the pi that I ssh into via windows powershell in order to develop and run my code. This is a very simple sample as it is just the start of the telemetry system edvelopment - recieve nad test data
 
 --> [IMU Code](https://github.com/1izard333/Technical-Sample/tree/main/LOBO-SAT)
+
+--> Telemetry System Documentation - [Mission Handbook (page 7)](https://raw.githubusercontent.com/1izard333/Technical-Sample/main/LOBO-SAT/doc/LOBO_Sat_Mission_Handbook.pdf#page=7)
 
 --> Work Images
 
@@ -16,5 +19,5 @@ Here are snippets of my technical work on the Sparkfun IMU icm-20948 with a rasp
 
 * [Picam with Raspberry Pi zero 2 w](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/images/pi-picam.jpeg)
 
-
+# Project Management
 Additionally, I wanted to share some other files I have been working with my team on for the project. These are incomplete, but may be of interest in the sense of providing some insight into my project management skills
