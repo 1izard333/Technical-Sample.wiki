@@ -12,4 +12,6 @@ Thank you for your time looking through my work!
 
 ### [STAR-TRAK](https://github.com/1izard333/Technical-Sample/wiki/STAR%E2%80%90TRAK)
 
+### [Orbital Sat Sim](https://github.com/1izard333/Technical-Sample/wiki/Orbital-Sat-Sim)
+
 ### [Mission Concept Design](https://github.com/1izard333/Technical-Sample/wiki/Mission-Concept-Design)
