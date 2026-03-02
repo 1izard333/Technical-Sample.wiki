@@ -8,9 +8,9 @@ On this project I developed a 1U CubeSat form-factor GPS testing payload. The pu
 
 I wanted to highlight my efforts in PCB design with Altium in this sample. I made a stacked PCB assembly to fit inside the constraints of a 1U CubeSat. The top board is known as the 'Battery Board', which hosts the batteries and SD card slots. The bottom 'Payload Board' has the MCU and all GPS components. I also included a 'remove-before-flight' pin for the full SmallSat feel, along with engravings while wiring. 
 
-This was one of the most exciting and enjoyable projects I have been on. I taught myself Altium, schematic drawing, and circuitry for this project as I had not taken any Electrical Engineering courses at the time, and had no prior experience with Altium. However, it was very neat to see my ideas come to fruition and simultaneously test the theory with components. 
+This was one of the most exciting and enjoyable projects I have been on. I taught myself Altium, schematic drawing, and circuitry for this project as this was a very new experience for me. However, it was very neat to see my ideas come to fruition and simultaneously test the theory with components. 
 
-I will be doing further PCB design with Altium for my BalloonSat, LOBO-SAT. 
+Scince then, I have developed more as an electrical engineer, and will be doing further PCB design with Altium for my BalloonSat, LOBO-SAT. 
 
 ### Battery Board
 * [Schematics](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/schematics/starTrakBatteryBoard.pdf)
