@@ -1,12 +1,12 @@
 Date: April 2025 - Present
 
-## The University of New Mexico Small Satellite Group LOBO-SAT
+## The University of New Mexico Small Satellite Group's LOBO-SAT
 
 LOBO-SAT is UNM Small Satellite Group's first mission - a videography and telemetry CubeSat form-factor BalloonSat which is manifested for launch at the end of May (exact date TBD).
 
-My role on this mission is both the project manager and also payload systems lead. I am currently working with the comms team to get the Sparkfun IMU icm-20948 to capture data and transmit it via a LoRa comms module. Additionally, I am investigating the capabilities of the Fisheye Arducam in comparison the the standard picam for our mission needs. Simultaneously I have been harvesting funds for the group, managing orders, and compiling the BoM for the mission. I also lead meetings, assigning tasks for students based on what has been done and what needs to be done.
+My role on this mission is both the project manager and also payload systems lead. I am currently working with the comms team to get the Sparkfun IMU icm-20948 to capture data and transmit it via a LoRa comms module. Additionally, I am investigating the capabilities of the Fisheye Arducam in comparison the the standard Picam for our mission needs. Simultaneously I have been harvesting funds for the group, managing orders, and compiling the BoM for the mission. I also lead meetings, assigning tasks for students based on what has been and needs to be done.
 
-# Payload Technical Work
+### Payload Technical Work
 Bellow are snippets of my technical work on the Sparkfun IMU icm-20948 with a raspberry pi zero 2 w. I have set up a virtual environment on the pi that I ssh into via windows powershell in order to develop and run my code. This is a very simple sample as it is just the start of the telemetry system development - receive and test data. The following technical samples are of the actual IMU code, the documentation I made for the current telemetry system, and also some images of the work.
 
 [IMU Code](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/code/imuMain.py)
