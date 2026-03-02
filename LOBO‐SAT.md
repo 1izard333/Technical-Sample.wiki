@@ -8,7 +8,7 @@ My role on this mission is both the project manager and also payload systems lea
 
 ### Payload Technical Work
 Below are snippets of my technical work on the Sparkfun IMU icm-20948 with a Raspberry pi zero 2 w. I have set up a virtual environment on the pi that I ssh into via windows powershell in order to develop and run my code. Data output is simply spat out on terminal. This is a very simple sample as it is just the start of the telemetry system development - receiving and testing data. The following technical samples are of the actual IMU code, the documentation I made for the current telemetry system, and also some images of the work. 
-
+---
 [IMU Code](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/code/imuMain.py)
 
 Telemetry System Documentation - [Mission Handbook (page 7)](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/doc/LOBO_Sat_Mission_Handbook.pdf#page=7)
