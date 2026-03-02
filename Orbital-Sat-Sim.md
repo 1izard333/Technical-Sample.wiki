@@ -8,6 +8,8 @@ The simulation depicts a satellite orbiting a planet/moon of choice from our sol
 
 I was inspired by MATLAB orbital simulations to give this a go. It was a fun little project and allowed me to geek out a bit on satellites. 
 
+---
+
 [Code Samples](https://github.com/1izard333/sat-orbit-sim/tree/main/app) 
 
 GUI Sample 
