@@ -1,5 +1,4 @@
 Date: April 2025 - Present
----
 
 ### The University of New Mexico Small Satellite Group's LOBO-SAT
 
