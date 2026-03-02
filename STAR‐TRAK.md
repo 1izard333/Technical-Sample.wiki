@@ -10,7 +10,7 @@ I wanted to highlight my efforts in PCB design with Altium in this sample. I mad
 
 This was one of the most exciting and enjoyable projects I have been on. I taught myself Altium, schematic drawing, and circuitry for this project as these were novel topics to me at the time. However, it was satisfying to see my ideas come to fruition and simultaneously test the theory with components. 
 
-Since then, I have developed more as an electrical engineer, and will be doing further PCB design with Altium for my BalloonSat, LOBO-SAT. 
+Since then, I have further developed my electrical engineer skills, and will be doing additional PCB design with Altium for my BalloonSat, LOBO-SAT. 
 
 ### Battery Board
 * [Schematics](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/schematics/starTrakBatteryBoard.pdf)
