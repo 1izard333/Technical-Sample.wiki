@@ -6,7 +6,7 @@ I created an orbital satellite simulation in Haskell for my final project in my 
 
 The simulation depicts a satellite orbiting a planet/moon of choice from our solar system. The orbital velocity, eccentricity, and altitude can be adjusted, along with the planet which will change the gravitational pull on the satellite. The simulation is unfortunately very unrealistic in the orbital calculations due to the time scope of the project; however, I felt it would be an interesting problem to solve especially with the mathematical capabilities in declarative programming. 
 
-I was inspired by MATLAB's orbital simulations to give this a go. It was a fun project and allowed me to geek out a bit on satellites. 
+I was inspired by MATLAB's orbital simulations to give this a go. It was a fun project and allowed me to review ideas on satellite orbits. 
 
 ---
 
