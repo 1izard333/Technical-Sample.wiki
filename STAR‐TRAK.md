@@ -16,10 +16,10 @@ I will be doing further PCB design with Altium for my BalloonSat, LOBO-SAT.
 * [Schematics](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/schematics/starTrakBatteryBoard.pdf)
 * [PCB - Front View](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/images/batteryBoardFront.png)
 * [PCB - Back View](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/images/batteryBoardBack.png)
-* [Raw File](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/rawFiles/batteryPCB.PcbDoc)
+* [Raw File](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/rawFiles/batteryPCB.PcbDoc) (need to download to view)
 
 ### Payload Board
 * [Schematics](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/schematics/starTrakPayloadBoard.pdf)
 * [PCB - Front View](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/images/payloadBoardFront.png)
 * [PCB - Back View](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/images/payloadBoardBack.png)
-* [Raw File](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/rawFiles/payloadPCB.PcbDoc)
+* [Raw File](https://github.com/1izard333/Technical-Sample/blob/main/STAR-TRAK/PCB/rawFiles/payloadPCB.PcbDoc) (need to download to view)
