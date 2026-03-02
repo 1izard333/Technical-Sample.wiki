@@ -4,7 +4,7 @@ Date: April 2025 - Present
 
 LOBO-SAT is UNM Small Satellite Group's first mission - a videography and telemetry CubeSat form-factor BalloonSat which is manifested for launch at the end of May (exact date TBD).
 
-My role on this mission is both the project manager and also payload systems lead. I am currently working with the comms team to get the Sparkfun IMU icm-20948 to capture data and transmit it via a LoRa comms module. Additionally, I am investigating the capabilities of the Fisheye Arducam in comparison the the standard Picam for our mission needs. Simultaneously I have been harvesting funds for the group, managing orders, and compiling the BoM for the mission. I also lead meetings, assigning tasks for students based on what has been and needs to be done.
+My role on this mission is both the project manager and also payload systems lead. I am currently working with the comms team to get the Sparkfun IMU icm-20948 to capture data and transmit it via a LoRa comms module. Additionally, I am investigating the capabilities of the Fisheye Arducam in comparison the the standard Picam for our mission needs. Simultaneously I have been harvesting funds for the group, managing orders, and compiling the BoM for the mission. I also lead meetings; assigning tasks for students based on what has been and needs to be done.
 
 
 ### Payload Technical Work
