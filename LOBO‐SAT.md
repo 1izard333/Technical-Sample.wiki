@@ -1,6 +1,7 @@
 Date: April 2025 - Present
+---
 
-## The University of New Mexico Small Satellite Group's LOBO-SAT
+### The University of New Mexico Small Satellite Group's LOBO-SAT
 
 LOBO-SAT is UNM Small Satellite Group's first mission - a videography and telemetry CubeSat form-factor BalloonSat which is manifested for launch at the end of May (exact date TBD).
 
