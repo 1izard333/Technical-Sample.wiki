@@ -6,6 +6,7 @@ LOBO-SAT is UNM Small Satellite Group's first mission - a videography and teleme
 
 My role on this mission is both the project manager and also payload systems lead. I am currently working with the comms team to get the Sparkfun IMU icm-20948 to capture data and transmit it via a LoRa comms module. Additionally, I am investigating the capabilities of the Fisheye Arducam in comparison the the standard Picam for our mission needs. Simultaneously I have been harvesting funds for the group, managing orders, and compiling the BoM for the mission. I also lead meetings, assigning tasks for students based on what has been and needs to be done.
 
+
 ### Payload Technical Work
 
 Below are snippets of my technical work on the Sparkfun IMU icm-20948 with a Raspberry pi zero 2 w. I have set up a virtual environment on the pi that I ssh into via windows powershell in order to develop and run my code. Data output is simply spat out on terminal. This is a very simple sample as it is just the start of the telemetry system development - receiving and testing data. The following technical samples are of the actual IMU code, the documentation I made for the current telemetry system, and also some images of the work. 
