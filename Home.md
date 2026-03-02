@@ -1,6 +1,6 @@
 **Elizabeth Witney's Technical Sample**
 
-I have organized this wiki into pages of various projects I wanted to share. Each section will provide a blurb of the work presented, along with links to the files of the work.
+I have organized this wiki into pages of various projects I wanted to share. Each section will provide an overview of the work presented, along with links to the files of the work.
 
 Below are the hyperlinks to the individual pages.
 
