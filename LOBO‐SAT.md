@@ -15,7 +15,7 @@ Below are snippets of my technical work on the Sparkfun IMU icm-20948 with a Ras
 [IMU Code](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/code/imuMain.py)
 
 Telemetry System Documentation - [Mission Handbook (page 7)](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/doc/LOBO_Sat_Mission_Handbook.pdf#page=7)
-* This is the Small Satellite Group's living overleaf document for the mission. Please reference page 7, section 5.5 Telemetry. 
+* This is the Small Satellite Group's living overleaf document for the mission. Please reference page 7, section 5.5 Telemetry. You may need to hit 'more pages' to get to the appropriate section. 
 
 Images
 * [Sparkfun IMU icm-20948 and Fisheye Arducam with a Raspberry Pi zero 2 w](https://github.com/1izard333/Technical-Sample/blob/main/LOBO-SAT/images/pi-imu-arducam.jpeg) 
